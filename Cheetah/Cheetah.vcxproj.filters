@@ -35,6 +35,9 @@
     <ClCompile Include="transcoding.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="about.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Cheetah.rc">
@@ -70,6 +73,12 @@
       <Filter>Resource Files</Filter>
     </Image>
     <Image Include="miniled2.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="C:\Users\tv4k\OneDrive\Desktop\small.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="small.png">
       <Filter>Resource Files</Filter>
     </Image>
   </ItemGroup>

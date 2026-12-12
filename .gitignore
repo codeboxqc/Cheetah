@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+*.user
+*.aps
+*.suo
+*.sln.docstates
+
+# Build artifacts
+x64/
+Win32/
+Debug/
+Release/
+Cheetah/x64/
+Cheetah/Debug/
+Cheetah/Release/
+*.obj
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.res
+*.idb
+*.lastbuildstate
+*.unsuccessfulbuild
+*.recipe
+*.FileListAbsolute.txt
+dist/
+
+# Test media
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.7z

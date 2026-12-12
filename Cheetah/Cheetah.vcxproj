@@ -131,6 +131,7 @@
     <ClInclude Include="targetver.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="about.cpp" />
     <ClCompile Include="Cheetah.cpp" />
     <ClCompile Include="transcoding.c" />
   </ItemGroup>
@@ -147,6 +148,7 @@
     <Image Include="miniled1.png" />
     <Image Include="miniled2.png" />
     <Image Include="small.ico" />
+    <Image Include="small.png" />
     <Image Include="web.png" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
